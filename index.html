@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,15 +8,16 @@
 
 <style>
     footer {
-    margin-top: 60px;
-    padding: 20px;
-    border-top: 1px solid #334155;
-}
+        margin-top: 60px;
+        padding: 20px;
+        border-top: 1px solid #334155;
+    }
 
-footer p {
-    font-size: 14px;
-    color: #94A3B8;
-}
+    footer p {
+        font-size: 14px;
+        color: #94A3B8;
+    }
+
     body {
         background-color: #0B1220;
         color: #FFFFFF;
@@ -23,7 +25,7 @@ footer p {
         text-align: center;
         padding: 100px 20px;
     }
-    
+
     h1 {
         color: #60A5FA;
         font-size: 42px;
@@ -38,101 +40,112 @@ footer p {
         font-size: 18px;
         line-height: 1.6;
     }
+
     nav {
-    margin-bottom: 60px;
-}
-
-nav a {
-    color: #60A5FA;
-    text-decoration: none;
-    margin: 0 15px;
-    font-size: 16px;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #FFFFFF;
-}
-    #social a {
-    display: inline-block;
-    background-color: #2563EB;
-    color: #FFFFFF;
-    text-decoration: none;
-    padding: 12px 25px;
-    margin: 8px;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-.profile-card {
-    background-color: #172033;
-    max-width: 600px;
-    margin: 40px auto;
-    padding: 30px;
-    border-radius: 15px;
-    border: 1px solid #334155;
-}
-#social a:hover {
-    background-color: #60A5FA;
-    transform: translateY(-3px);
-}
-    .cta-button {
-    display: inline-block;
-    background-color: #2563EB;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 8px;
-    font-weight: bold;
-    margin-top: 15px;
-    transition: 0.3s;
-}
-
-.cta-button:hover {
-    background-color: #60A5FA;
-    transform: translateY(-3px);
-}
-.profile-image {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    object-position: center 20%;
-    border-radius: 50%;
-    border: 3px solid #60A5FA;
-    margin-bottom: 20px;
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
-    body {
-        padding: 40px 15px;
-    }
-
-    h1 {
-        font-size: 30px;
+        margin-bottom: 60px;
     }
 
     nav a {
+        color: #60A5FA;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #FFFFFF;
+    }
+
+    #social a {
         display: inline-block;
+        background-color: #2563EB;
+        color: #FFFFFF;
+        text-decoration: none;
+        padding: 12px 25px;
         margin: 8px;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
     }
 
     .profile-card {
-        padding: 20px;
+        background-color: #172033;
+        max-width: 600px;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        border: 1px solid #334155;
     }
-}
+
+    #social a:hover {
+        background-color: #60A5FA;
+        transform: translateY(-3px);
+    }
+
+    .cta-button {
+        display: inline-block;
+        background-color: #2563EB;
+        color: white;
+        text-decoration: none;
+        padding: 12px 25px;
+        border-radius: 8px;
+        font-weight: bold;
+        margin-top: 15px;
+        transition: 0.3s;
+    }
+
+    .cta-button:hover {
+        background-color: #60A5FA;
+        transform: translateY(-3px);
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        object-position: center 20%;
+        border-radius: 50%;
+        border: 3px solid #60A5FA;
+        margin-bottom: 20px;
+    }
+
+    /* Mobile responsive design */
+    @media (max-width: 600px) {
+        body {
+            padding: 40px 15px;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 8px;
+        }
+
+        .profile-card {
+            padding: 20px;
+        }
+    }
 </style>
 </head>
 
 <body>
+
 <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#interests">Interests</a>
+    <a href="#skills">My Skills</a>
     <a href="#social">Social Media</a>
 </nav>
-    <section id="home" class="profile-card">
-        <img class="profile-image" src="profile.png" alt="Profile photo">
+
+<!-- HOME -->
+<section id="home" class="profile-card">
+    <img class="profile-image" src="profile.png" alt="Profile photo">
+
     <h1>Hi, I'm Ashish Kumar 👋</h1>
     <h2>Student | Creative Thinker | Learner</h2>
 
@@ -140,11 +153,12 @@ nav a:hover {
         Welcome to my personal website.
         I'm exploring technology, creativity, sports and new opportunities.
     </p>
-        <a href="#interests" class="cta-button">Explore My Interests</a>
+
+    <a href="#interests" class="cta-button">Explore My Interests</a>
 </section>
 
-
-    <section id="about" class="profile-card">
+<!-- ABOUT -->
+<section id="about" class="profile-card">
     <h2>About Me</h2>
 
     <p>
@@ -154,17 +168,27 @@ nav a:hover {
         and build a better future.
     </p>
 </section>
+
+<!-- INTERESTS -->
 <section id="interests" class="profile-card">
     <h2>My Interests</h2>
 
     <p>🏃 Athletics and Running</p>
-
     <p>♟️ Chess</p>
-
     <p>🎨 Art and Creativity</p>
-
 </section>
 
+<!-- SKILLS -->
+<section id="skills" class="profile-card">
+    <h2>My Skills</h2>
+
+    <p>🏃 Athletics</p>
+    <p>♟️ Chess</p>
+    <p>🇬🇧 English Learning</p>
+    <p>💻 HTML & CSS</p>
+</section>
+
+<!-- SOCIAL MEDIA -->
 <section id="social" class="profile-card">
     <h2>Find Me Online</h2>
 
@@ -184,8 +208,10 @@ nav a:hover {
         <a href="https://www.youtube.com/@Ashsky_art" target="_blank" rel="noopener noreferrer">YouTube</a>
     </p>
 </section>
+
 <footer>
     <p>© 2026 Ashish Kumar. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
