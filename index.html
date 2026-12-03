@@ -156,6 +156,25 @@ html {
 @keyframes blink {
     50% { border-color: transparent; }
 }
+    /* Light mode */
+body.light-mode {
+    background-color: #F1F5F9;
+    color: #0F172A;
+}
+
+body.light-mode .profile-card {
+    background-color: #FFFFFF;
+    border-color: #CBD5E1;
+}
+
+body.light-mode p {
+    color: #334155;
+}
+
+body.light-mode h1,
+body.light-mode h2 {
+    color: #2563EB;
+}
 </style>
 </head>
 
@@ -169,7 +188,9 @@ html {
     <a href="#projects">Projects</a>
     <a href="#social">Social Media</a>
 </nav>
-
+<button id="theme-toggle" class="cta-button" onclick="toggleTheme()">
+    ☀️ Light Mode
+</button>
 <!-- HOME -->
 <section id="home" class="profile-card">
     <img class="profile-image" src="profile.png" alt="Profile photo">
@@ -266,6 +287,18 @@ html {
 <footer>
     <p>© 2026 Ashish Kumar. All rights reserved.</p>
 </footer>
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("light-mode");
 
+    const button = document.getElementById("theme-toggle");
+
+    if (document.body.classList.contains("light-mode")) {
+        button.textContent = "🌙 Dark Mode";
+    } else {
+        button.textContent = "☀️ Light Mode";
+    }
+}
+</script>
 </body>
 </html>
