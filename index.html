@@ -138,6 +138,24 @@ html {
             padding: 20px;
         }
     }
+    .typing {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #60A5FA;
+    width: 0;
+    animation: typing 3s steps(24, end) forwards,
+               blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 24ch; }
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
 </style>
 </head>
 
@@ -156,7 +174,7 @@ html {
 <section id="home" class="profile-card">
     <img class="profile-image" src="profile.png" alt="Profile photo">
 
-    <h1>Hi, I'm Ashish Kumar 👋</h1>
+   <h1 class="typing">Hi, I'm Ashish Kumar 👋</h1>
     <h2>Student | Creative Thinker | Learner</h2>
 
     <p>
