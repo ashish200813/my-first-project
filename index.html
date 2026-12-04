@@ -414,6 +414,37 @@
     line-height: 1.9;
     white-space: pre-line;
 }
+    /* SMOOTH HOVER ANIMATIONS */
+.profile-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(96, 165, 250, 0.12);
+}
+
+/* FLOATING PROFILE IMAGE */
+.hero-image .profile-image {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
 </style>
 </head>
 
